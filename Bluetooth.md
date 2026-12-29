@@ -16,9 +16,13 @@ Do lokalnych odczytów nie potrzebujesz konta PELE BMS, Tailscale ani Home Assis
 
 ## 2. Pobierz i otwórz instalator APK
 
+[Umowa licencyjna / License agreement](LICENCJA-0.8.10.md) · [Najnowsze wydanie / Latest release](https://github.com/laskowskiwebnet-droid/PELE_BMS/releases/latest)
+
+Po instalacji wybierz język i przeczytaj umowę do końca. Aby kontynuować, zaznacz akceptację i wybierz OK. Ilustracje przedstawiają starszą wersję.
+
 Na telefonie z Androidem 8 lub nowszym wejdź na GitHub. Otwórz repozytorium laskowskiwebnet-droid/PELE_BMS.
 
-- Releases   /   Assets — **`PELE-BMS-0.8.5.apk`**
+- Releases   /   Assets — **`PELE-BMS-0.8.10.apk`**
 - Pierwsza instalacja — **`Zainstaluj`**
 - Poprzednia wersja — **`Aktualizuj`**
 
